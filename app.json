@@ -1,5 +1,6 @@
 {
   "expo": {
+    "scheme": "anti-counterfeiting-mobile-app",
     "name": "anti-counterfeiting-mobile-app",
     "slug": "anti-counterfeiting-mobile-app",
     "version": "1.0.0",

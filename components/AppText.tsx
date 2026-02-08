@@ -1,0 +1,7 @@
+import { Text, TextProps } from "react-native";
+
+export default function AppText(props: TextProps) {
+  return (
+    <Text {...props} style={[{ fontSize: 16, color: "#111" }, props.style]} />
+  );
+}
